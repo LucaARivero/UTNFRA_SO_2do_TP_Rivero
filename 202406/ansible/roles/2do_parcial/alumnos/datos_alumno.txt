@@ -1,0 +1,5 @@
+Nombre: luca rivero
+División: 115
+Materia: Sistemas Operativos
+Parcial: 2do Parcial
+

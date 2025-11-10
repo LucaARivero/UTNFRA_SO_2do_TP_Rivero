@@ -1,0 +1,4 @@
+Hostname: VMTP2
+Sistema Operativo: Ubuntu
+Usuario: vagrant
+
